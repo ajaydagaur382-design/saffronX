@@ -1038,8 +1038,9 @@ footer p {
 
 @media (max-width: 600px) {
     .demo-modal-content {
-        padding: 25px 18px;
-    }
+    padding: 16px 18px;
+    max-height: 72vh;
+}
 
     .demo-form-grid {
         grid-template-columns: 1fr;
@@ -1368,10 +1369,11 @@ footer p {
     position: relative;
 }
 
-.pos-phone-screen img {
+.pos-phone-screen img,
+.pos-phone-screen video {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: fill;
     display: block;
     transition: opacity 0.4s ease;
 }
@@ -2802,10 +2804,11 @@ footer p {
 
 
         <p class="hero-description">
-            At SaffronX, we build thoughtful software products
-            designed to simplify work, solve real business
-            challenges and help businesses move forward.
-        </p>
+    Give your customers a digital QR menu, an easy ordering
+    experience, and instant UPI payments — all through one
+    simple website. No middlemen. No commissions.
+    You keep 100% of your earnings.
+</p>
 
         <div class="hero-buttons">
 
@@ -2923,7 +2926,7 @@ footer p {
         <div class="how-step">
             <div class="step-number">3</div>
             <h3>Receive orders</h3>
-            <p>You receive the customer's order directly on your WhatsApp.</p>
+            <p>You receive the customer's order directly on your admin panel or WhatsApp.</p>
         </div>
 
         <div class="how-step">
@@ -2988,7 +2991,7 @@ footer p {
                     <span class="premium-feature-icon">📊</span>
                     <div>
                         <h4>Business Insights</h4>
-                        <p>Understand your business at a glance.</p>
+                        <p>Keep client data with orders details and analys.</p>
                     </div>
                 </div>
 
@@ -3014,9 +3017,9 @@ footer p {
         <div class="pos-phone-stage">
             <div class="pos-phone">
                 <div class="pos-phone-screen">
-                    <img id="posShowcaseImage"
-                         src="images/pos-home.png"
-                         alt="Saffron POS Feature">
+                    <video autoplay muted loop playsinline>
+    <source src="images/Saffron food Pos video.mp4" type="video/mp4">
+</video>
                 </div>
             </div>
         </div>
@@ -3116,16 +3119,12 @@ footer p {
             </div>
             <div class="sx-plan-saving" id="silverSaving"></div>
 
-            <div class="sx-plan-check">✓ <span>Basic Website</span></div>
-<div class="sx-plan-check">✓ <span>WhatsApp Orders</span></div>
-<div class="sx-plan-check">✓ <span>Customer Data on Owner's Email</span></div>
-<div class="sx-plan-check unavailable">— <span>Admin Panel</span></div>
-<div class="sx-plan-check unavailable">— <span>Staff Management</span></div>
-<div class="sx-plan-check unavailable">— <span>Attendance Management</span></div>
-<div class="sx-plan-check unavailable">— <span>Data Download</span></div>
-<div class="sx-plan-check unavailable">— <span>Marketing Features</span></div>
-            <button class="sx-choose-silver">Choose Silver</button>
-        </div>
+<div class="sx-plan-check">✓ <span>Your Own Restaurant Website</span></div>
+<div class="sx-plan-check">✓ <span>Digital QR Menu for Every Table</span></div>
+<div class="sx-plan-check">✓ <span>Receive Orders Directly on WhatsApp</span></div>
+<div class="sx-plan-check">✓ <span>Customer Details & Order Records</span></div>
+<div class="sx-plan-check">✓ <span>No Third-Party Ordering Platform</span></div>
+<div class="sx-plan-check">✓ <span>Easy Online Menu & Price Updates</span></div>        </div>
 
         <div class="sx-plan-column golden-plan">
             <div class="sx-popular-label">MOST POPULAR</div>
@@ -3144,13 +3143,16 @@ footer p {
             </div>
             <div class="sx-plan-saving" id="goldenSaving"></div>
 
-<div class="sx-plan-check">✓ <span>Basic Website</span></div>
-<div class="sx-plan-check">✓ <span>WhatsApp Orders</span></div>
-<div class="sx-plan-check">✓ <span>Customer Data on Owner's Email</span></div>
-<div class="sx-plan-check">✓ <span>Admin Panel</span></div>
+<div class="sx-plan-check">✓ <span>Your Own Restaurant Website</span></div>
+<div class="sx-plan-check">✓ <span>Digital QR Menu for Every Table</span></div>
+<div class="sx-plan-check">✓ <span>Receive Orders Directly on WhatsApp</span></div>
+<div class="sx-plan-check">✓ <span>Customer Details & Order Records</span></div>
+<div class="sx-plan-check">✓ <span>No Third-Party Ordering Platform</span></div>
+<div class="sx-plan-check">✓ <span>Easy Online Menu & Price Updates</span></div>
+<div class="sx-plan-check">✓ <span>Smart Admin Panel</span></div>
 <div class="sx-plan-check">✓ <span>Staff Management</span></div>
-<div class="sx-plan-check">✓ <span>Attendance Management</span></div>
-<div class="sx-plan-check">✓ <span>Data Download</span></div>
+<div class="sx-plan-check">✓ <span>Staff Attendance Management</span></div>
+<div class="sx-plan-check">✓ <span>Download Business Data & Reports</span></div>
 <div class="sx-plan-check">✓ <span>Marketing Features</span></div>
 
             <button class="sx-choose-golden">Choose Golden →</button>
